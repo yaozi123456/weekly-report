@@ -508,6 +508,19 @@
 <div class="cl-row cl-sub"><div class="cl-k">单日波动</div><div class="cl-v">12.19 <span class="up">+20.3%</span>（倍数 1.26，上周 1.28）、12.21 <span class="down">-20.4%</span>、12.25 <span class="up">+13.4%</span>，随大盘。</div></div>
 </div>
 </div>
+<div class="sec-title">分部涨跌归因（三款游戏日店均人次合计）</div>
+<div class="concl">
+<div class="concl-card"><div class="concl-head"><span class="gdot" style="background:#3070E0"></span><span class="gname">三款合计 · 分部涨跌归因</span><span class="concl-badge">全国 88.54 · +1.1%</span></div>
+<div class="cl-row"><div class="cl-k">一分部 +1.6%</div><div class="cl-v">无畏契约 <span class="up">+0.86</span> ＞ 英雄联盟 <span class="up">+0.38</span> ＞ 三角洲行动 <span class="up">+0.09</span></div></div>
+<div class="cl-row"><div class="cl-k">二分部 +1.5%</div><div class="cl-v">无畏契约 <span class="up">+0.92</span> ＞ 英雄联盟 <span class="up">+0.49</span> ＞ 三角洲行动 <span class="down">-0.12</span></div></div>
+<div class="cl-row"><div class="cl-k">三分部 -0.6%</div><div class="cl-v">三角洲行动 <span class="down">-0.80</span>（主因）＞ 英雄联盟 <span class="down">-0.12</span>；无畏契约 <span class="up">+0.42</span> 部分对冲</div></div>
+<div class="cl-row"><div class="cl-k">四分部 +1.2%</div><div class="cl-v">无畏契约 <span class="up">+0.93</span> ＞ 英雄联盟 <span class="up">+0.34</span> ＞ 三角洲行动 <span class="up">+0.04</span></div></div>
+<div class="cl-row cl-sub"><div class="cl-k">门店数</div><div class="cl-v">全国上机门店 1,603→1,592（-0.7%），把店均增速从人次增速 +1.2% 抬到 +1.9%（+0.7pp）。三分部最典型：门店 269→263（-2.2%）、上网人次 -1.5%，店均仍 +0.7%；其无畏契约启动门店 268→262（-2.2%）、人次 -0.6%，店均 +1.2%。一、二、四分部门店变动都不到 0.8%，影响较小。</div></div>
+<div class="cl-row cl-sub"><div class="cl-k">机器数</div><div class="cl-v">单店平均客户机：四 73.9 ＞ 三 71.0 ＞ 一 66.5 ＞ 二 64.4 台，与三款店均人次水平（四 107.7 ＞ 三 88.3 ＞ 二 86.7 ＞ 一 86.0）大体同向。门店级相关：机器数 vs 周人次 0.54（R² 0.29），vs 周环比 0.04 —— 定基数，不定涨跌。</div></div>
+</div>
+</div>
+<div class="kpi-note">注：三款合计 = 三款日店均游戏人次直接相加。分游戏贡献 = 该游戏本期与上期日店均游戏人次之差（人次/店/天，2 位小数，三项加总 = 分部三款合计差，四舍五入有 ±0.01）。门店数 = 表一 EOMS 上机门店数；游戏启动门店数为表二口径。机器数 = EOMS 门店管理「客户机数量」（2026-12-29 快照，无历史值，仅作截面相关）；门店级 Pearson r，n = 1,579。</div>
+
 <div class="sec-title">核心指标概览（全国上机数据 · 三款游戏 · 四大分部）</div>
   <div class="kpi-sub">表一 · 上机数据（全国 · 四大分部）</div>
   <table class="kpi-matrix" id="mtxOnline">
@@ -657,6 +670,7 @@
     <b>结论卡口径</b>：分部分行均使用<b>日店均口径</b>的环比（本期 12.19–12.25 与上期 12.12–12.18 均为 7 天，等长可比）；<b>大盘卡</b>先按环比由高到低列出四大分部的日店均上机人次与日人均上机时长，再以「门店变化」两行说明分部数据变化的原因（上行写排名第一、下行写排名末位；按同店、新店、闭店拆解）；<b>三款游戏卡</b>同样先列两个指标的分部环比排序，再给出「游戏因素 / 分部因素 / 单日波动」三行说明。
     <b>门店变化口径</b>：按门店名称跨期对齐（同名门店视为同店），<code>ImportLogoutComputer</code> 事件本期 vs 上期上网人次差；同店 = 两期均有记录的门店，新店 = 本期有、上期无，闭店 = 上期有、本期无；括号内为人次差，不是门店数、也不是时长。<br>
     <b>排序与排名</b>：表一、表二的分部行固定按<b>营运一部 → 二部 → 三部 → 四部</b>排列，不按数值排序；结论卡行内各指标按对应指标的环比由高到低排列，便于直接看出谁跑赢、谁跑输。<br>
+    <b>分部涨跌归因</b>：三款合计 = 3 款游戏「日店均游戏人次」之和；分游戏贡献 = 该游戏本期 vs 上期日店均游戏人次的差值（人次/店/天），三项加总 = 分部三款合计差（四舍五入 ±0.01）。门店数效应：日店均 = 人次 ÷ 门店数 ÷ 天数，门店减少会机械抬高店均；「上机门店」为 EOMS 表一口径，「启动门店」为神策进程日表口径，不可混用。单店机器数取自 EOMS 门店管理「客户机数量」（2026-12-29 快照，无历史值），门店层面 Pearson 相关：机器数 vs 三款周人次 r=0.54、vs 周环比 r=0.04（n=1,579）。<br>
     <b>单日波动</b>：周中与周末的潮汐差异是普遍规律（本期周末/工作日倍数：13 款 1.32、无畏契约 1.40、三角洲 1.30、英雄联盟 1.26，与上期同相位基本一致），故结论卡不再逐日挑选「单日明显增长」，只说明波动来自潮汐还是版本 / 赛事节点；涉及大盘的单日口径以 <b>13 款游戏进程人次合计</b>作为代理。<br>
     <b>图表</b>：X 轴固定 11.25–12.25（31 天），逐日序列已更新至本期最后一天 12.25；「全国」视图展示三款游戏全国趋势 + 聚玩渗透率虚线，单游戏视图展示「该游戏全国 + 四大分部」5 条线。本期 11.25–12.25 内无法定节假日、无调休上班日，hover 只显示周几。<br>
     <b>来源</b>：进程数据 = 神策 <code>ImportUserShopGameProcessStat</code> 事件（13 款游戏、2026-12-12~12-25）；任务数据 = EOVS 任务接口 <code>taskList</code> + <code>taskUserDetail</code> 明细（13 款游戏全部周期任务，完成时间落在 12.12–12.25）；上机数据 = 神策 <code>ImportLogoutComputer</code> 离机事件（与 EOMS QuickBI 看板一致）；趋势图 11.25–12.11 的逐日上机曲线沿用既有归档数据。文末竞品网吧与游戏资讯为公开渠道信息，逐条标注来源，不纳入数据分析结论。<br>
